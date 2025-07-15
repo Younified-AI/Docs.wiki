@@ -1,17 +1,14 @@
-Welcome to the Docs wiki!
+# Python code for OAuth2.0 login
 Reusable Python script for logging in using OAuth 2.0, you can use the requests library along with requests-oauthlib. Below is a basic example of how to implement OAuth 2.0 login. This example assumes you are using a generic OAuth 2.0 provider.
-Prerequisites
 
+### Prerequisites
 Make sure you have the required libraries installed. You can install them using pip:
 
-bash
-
+```bash
 pip install requests requests-oauthlib
-
-OAuth 2.0 Login Script
-
-python
-
+```
+### OAuth 2.0 Login Script
+```bash
 import requests
 from requests_oauthlib import OAuth2Session
 
@@ -47,16 +44,12 @@ if __name__ == '__main__':
     # Example of making an authenticated request
     response = oauth_session.get('https://provider.com/api/user')
     print('User info:', response.json())
+```
+### Explanation
 
-Explanation
-
-    Configuration: Replace CLIENT_ID, CLIENT_SECRET, AUTHORIZATION_BASE_URL, TOKEN_URL, REDIRECT_URI, and SCOPE with your OAuth provider's details.
-    OAuth2Session: This class manages the OAuth 2.0 flow.
-    Authorization URL: The user is redirected to this URL to authorize the application.
-    Redirect Response: After authorization, the user is redirected back to your application with a code. The user needs to paste this URL back into the script.
-    Fetch Token: The script exchanges the authorization code for an access token.
-    Authenticated Requests: You can use the oauth_session to make authenticated requests to the API.
-
-Usage
-
-Run the script, follow the printed URL to authorize, and paste the redirect URL back into the script. The script will then fetch the access token and allow you to make authenticated requests.
+    1.**Configuration**: Replace `CLIENT_ID`, `CLIENT_SECRET`, `AUTHORIZATION_BASE_URL`, `TOKEN_URL`, `REDIRECT_URI`, and SCOPE with your OAuth provider's details.
+    2.**OAuth2Session**: This class manages the OAuth 2.0 flow.
+    3. **Authorization URL**: The user is redirected to this URL to authorize the application.
+    4. **Redirect Response**: After authorization, the user is redirected back to your application with a code. The user needs to paste this URL back into the script.
+    5. **Fetch Token**: The script exchanges the authorization code for an access token.
+    6. **Authenticated Requests**: You can use the `oauth_session` to make authenticated requests to the API.
