@@ -2,7 +2,7 @@
 
 ## sub1
 ```bash
-codes heer
+codes here
 ```
 
 ### end
