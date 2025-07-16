@@ -8,7 +8,7 @@ Make sure you have the required libraries installed. You can install them using 
 pip install requests requests-oauthlib
 ```
 ### OAuth 2.0 Login Script
-```bash
+```python
 import requests
 from requests_oauthlib import OAuth2Session
 
