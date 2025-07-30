@@ -114,7 +114,10 @@ We follow consistent standards to ensure high-quality, maintainable code.
 
 ## 🧱 Workflow
 
-1. Create a feature branch: `git checkout -b feature/new-auth-flow`
+1. Create a feature branch: 
+     `git checkout main`
+     `git pull origin main`
+     `git checkout -b feature/new-auth-flow`
 2. Commit changes using [Conventional Commits](https://www.conventionalcommits.org/):
    - `feat: add login endpoint`
    - `fix: resolve timeout in API call`
