@@ -73,11 +73,11 @@ ruff check .
 ```
 ### Documentation 
 
-See [docs/index.md ](https://chat.qwen.ai/c/docs/index.md).
+See [docs/index.md ]().
 
 ### Contributing 
 
-Please read [CONTRIBUTING.md ](https://chat.qwen.ai/c/CONTRIBUTING.md) for guidelines.
+Please read [CONTRIBUTING.md ](https://github.com/github/docs/blob/main/.github/CONTRIBUTING.md) for guidelines.
 
 ### License
 ```
