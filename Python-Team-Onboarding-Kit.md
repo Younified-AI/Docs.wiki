@@ -88,7 +88,7 @@ This project is designed to help you...
 
 ## Installation
 To install this project, run:
-```bash
+
 git clone https://github.com/username/repo.git
 ```
 
@@ -97,12 +97,8 @@ git clone https://github.com/username/repo.git
 
 Please read [CONTRIBUTING.md ](https://github.com/github/docs/blob/main/.github/CONTRIBUTING.md) for guidelines.
 
-### License
-```
 
----
-
-## 📄 2. `CONTRIBUTING.md` – Team Guidelines
+## 2. `CONTRIBUTING.md` – Team Guidelines
 
 ```markdown
 # Contributing to My Python Package
