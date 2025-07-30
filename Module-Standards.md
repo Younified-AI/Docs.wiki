@@ -113,8 +113,7 @@ Example:
 ```python
 def test_add_numbers():
     assert add(2, 3) == 5
-```# 
- 
+```
 ✅ **Test Coverage** 
 
 Use `pytest-cov` and aim for ≥80% coverage. 
