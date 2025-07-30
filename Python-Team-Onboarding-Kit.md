@@ -68,8 +68,15 @@ pytest
 black .
 isort .
 
-# Check linting
+# Check
 ruff check .
+black --check .
+mypy src/
+
+# Fix
+ruff check . --fix
+black .
+isort .
 ```
 ### Documentation 
 
