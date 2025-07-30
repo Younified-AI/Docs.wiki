@@ -33,7 +33,7 @@ python-team-template/
 ├── LICENSE
 └── .gitignore
 ```
-1. `README.md` – **Project Overview**
+## 1. `README.md` – **Project Overview**
 ```markdown
 # My Python Package
 
