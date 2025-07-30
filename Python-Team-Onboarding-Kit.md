@@ -73,7 +73,25 @@ ruff check .
 ```
 ### Documentation 
 
-See [docs/index.md ]().
+Example of `index.md`
+```markdown
+# My Awesome Project
+
+## Introduction
+This project is designed to help you...
+
+## Table of Contents
+- [Installation](#installation)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Installation
+To install this project, run:
+```bash
+git clone https://github.com/username/repo.git
+```
+
 
 ### Contributing 
 
