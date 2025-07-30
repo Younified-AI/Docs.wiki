@@ -1,5 +1,5 @@
 ## Python Team Onboarding Kit
-to help your team start with consistent, high-quality Python code using GitHub, modern tooling, and best practices.
+to help our team start with consistent, high-quality Python code using GitHub, modern tooling, and best practices.
 A ready-to-use template for Python projects with standards, tooling, and collaboration workflows. 
 
 ### Repository Structure
