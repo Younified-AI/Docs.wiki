@@ -146,15 +146,19 @@ After this, all tools (`curl`, `apt`, `ping`, Gradle) will work as expected.
 
 ## 🔴 Problem
 Running `./run-dev.sh` (which executes `gradle bootRun`) consistently failed with:
-
-
-FAILURE: Build failed with an exception.
-What went wrong:
-A new daemon was started but could not be connected to.
-...
-The first result from the daemon was empty. The daemon process may have died or a non-daemon process is reusing the same port.
 ```
 
+FAILURE: Build failed with an exception.
+
+What went wrong:
+
+A new daemon was started but could not be connected to.
+
+...
+
+The first result from the daemon was empty. The daemon process may have died or a non-daemon process is reusing the same port.
+
+```markdown
 Even basic localhost TCP communication was broken:
 ```bash
 echo hello | nc 127.0.0.1 5000  # → hung indefinitely
