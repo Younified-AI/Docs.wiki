@@ -141,14 +141,12 @@ After this, all tools (`curl`, `apt`, `ping`, Gradle) will work as expected.
 
 # fix on localhosts
 
-Here is a ready-to-share **Markdown file** summarizing the issue, root cause, and resolution for your team:
-
 ```markdown
 # 🛠️ Gradle Daemon Failure on GCP Ubuntu VM – Root Cause & Fix
 
 ## 🔴 Problem
 Running `./run-dev.sh` (which executes `gradle bootRun`) consistently failed with:
-```
+
 
 FAILURE: Build failed with an exception.
 What went wrong:
