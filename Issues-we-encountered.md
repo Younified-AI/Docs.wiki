@@ -96,3 +96,79 @@ To serve traffic over HTTPS:
 > ✅ **Summary**:  
 > Internet accessibility requires **(1)** app bound to `0.0.0.0`, **(2)** correct firewall rule, and **(3)** matching network tag on the VM.
 ```
+
+# Google Cloud Firewall & Project Configuration Notes
+
+## 🔧 Project Configuration Warning
+
+When setting the active Google Cloud project:
+
+```bash
+gcloud config set project reliable-osprey-465216-f8
+```
+
+You may see this warning:
+
+> **WARNING**: Your active project does not match the quota project in your local Application Default Credentials (ADC) file. This might result in unexpected quota issues.
+
+### Why it matters:
+- The **active project** (`gcloud config`) controls CLI defaults.
+- The **quota project** (in `~/.config/gcloud/application_default_credentials.json`) determines which project is billed/enforced for API quota when using ADC (e.g., in scripts or client libraries).
+- A mismatch can cause unexpected quota limits or billing attribution.
+
+### How to fix:
+#### Option 1: Re-authenticate ADC with the correct project
+```bash
+gcloud auth application-default login --project=reliable-osprey-465216-f8
+```
+
+#### Option 2: Set a global quota project (without regenerating ADC)
+```bash
+gcloud config set billing/quota_project reliable-osprey-465216-f8
+```
+
+> ✅ Use this if you want all ADC-based tools to use a specific billing/quota project regardless of the active `gcloud` project.
+
+---
+
+## 🔥 Checking Firewall Rules for Ports 3000 and HTTPS (443)
+
+### List all firewall rules
+```bash
+gcloud compute firewall-rules list --format="table(name, network, direction, allowed, sourceRanges, targetTags)"
+```
+
+### Check specifically for port 3000
+```bash
+gcloud compute firewall-rules list --filter="allowed~'3000'" \
+  --format="table(name, allowed, sourceRanges, direction)"
+```
+
+### Check specifically for HTTPS (port 443)
+```bash
+gcloud compute firewall-rules list --filter="allowed~'443'" \
+  --format="table(name, allowed, sourceRanges, direction)"
+```
+
+### Key things to verify:
+- Rule direction is **INGRESS**.
+- Protocol includes `tcp:3000` or `tcp:443`.
+- `sourceRanges` includes your required CIDR (e.g., `0.0.0.0/0` for public access).
+- `targetTags` or `targetServiceAccounts` match your VM instances (if used).
+
+---
+
+## ➕ Creating a Firewall Rule (if needed)
+
+### Example: Allow port 3000
+```bash
+gcloud compute firewall-rules create allow-port-3000 \
+  --allow tcp:3000 \
+  --direction=INGRESS \
+  --source-ranges=0.0.0.0/0 \
+  --target-tags=web-server  # optional but recommended for security
+```
+
+> ⚠️ **Security Note**: Avoid using `0.0.0.0/0` for non-public services. Restrict to trusted IPs or VPC ranges when possible.
+
+HTTPS (port 443) is typically already open in environments serving public web traffic, but always verify.
