@@ -173,6 +173,8 @@ gcloud compute firewall-rules create allow-port-3000 \
 
 HTTPS (port 443) is typically already open in environments serving public web traffic, but always verify.
 
+---
+
 ## Reserve Static IP and attach it to Gitlab server
 ```bash
 # 1. Reserve static IP (if not done)
