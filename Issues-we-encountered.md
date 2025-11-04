@@ -172,3 +172,30 @@ gcloud compute firewall-rules create allow-port-3000 \
 > ⚠️ **Security Note**: Avoid using `0.0.0.0/0` for non-public services. Restrict to trusted IPs or VPC ranges when possible.
 
 HTTPS (port 443) is typically already open in environments serving public web traffic, but always verify.
+
+## Reserve Static IP and attach it to Gitlab server
+```bash
+# 1. Reserve static IP (if not done)
+gcloud compute addresses create gitlab-static-ip --region=us-central1
+
+# 2. Get the assigned IP
+STATIC_IP=$(gcloud compute addresses describe gitlab-static-ip --region=us-central1 --format='value(address)')
+echo "Static IP: $STATIC_IP"
+
+# 3. Stop VM (required if currently has an external IP)
+gcloud compute instances stop gitlab-instance --zone=us-central1-a
+
+# 4. Remove old access config
+gcloud compute instances delete-access-config gitlab-instance \
+    --access-config-name "external-nat" \
+    --zone=us-central1-a
+
+# 5. Attach static IP
+gcloud compute instances add-access-config gitlab-instance \
+    --access-config-name "external-nat" \
+    --address="$STATIC_IP" \
+    --zone=us-central1-a
+
+# 6. Start VM
+gcloud compute instances start gitlab-instance --zone=us-central1-a
+```
