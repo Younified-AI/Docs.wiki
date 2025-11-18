@@ -202,7 +202,8 @@ gcloud compute instances add-access-config gitlab-instance \
 gcloud compute instances start gitlab-instance --zone=us-central1-a
 ```
 ---
-active project does not match the quota project
+
+## Active project does not match the quota project
 
 ```bash
 % gcloud config set project reliable-osprey-465216-f8                                                                    
