@@ -201,3 +201,36 @@ gcloud compute instances add-access-config gitlab-instance \
 # 6. Start VM
 gcloud compute instances start gitlab-instance --zone=us-central1-a
 ```
+---
+active project does not match the quota project
+
+```bash
+% gcloud config set project reliable-osprey-465216-f8                                                                    
+WARNING: Your active project does not match the quota project in your local Application Default Credentials file. This might result in unexpected quota issues.
+
+% gcloud config get-value project
+reliable-osprey-465216-f8
+
+% gcloud auth application-default set-quota-project reliable-osprey-465216-f8
+ERROR: (gcloud.auth.application-default.set-quota-project) There was a problem refreshing your current auth tokens: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+
+
+% gcloud auth application-default login
+Your browser has been opened to visit:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=764086051850-6qr4p6gpi6hn506pt8ejuq83di341hur.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8085%2F&scope=openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fsqlservice.login&state=xqT6jtAu2KwTUK1TvOyL8WrGLhUeVl&access_type=offline&code_challenge=-a9rYAFD82OyqD4WhM8RxTFiXmM8EwLJi5XqUzZGN2Y&code_challenge_method=S256
+
+Credentials saved to file: [/Users/atooz/.config/gcloud/application_default_credentials.json]
+
+These credentials will be used by any library that requests Application Default Credentials (ADC).
+
+Quota project "youai-sandbox" was added to ADC which can be used by Google client libraries for billing and quota. Note that some services may still bill the project owning the resource.
+
+% gcloud auth application-default set-quota-project reliable-osprey-465216-f8
+
+Credentials saved to file: [/Users/atooz/.config/gcloud/application_default_credentials.json]
+
+These credentials will be used by any library that requests Application Default Credentials (ADC).
+
+Quota project "reliable-osprey-465216-f8" was added to ADC which can be used by Google client libraries for billing and quota. Note that some services may still bill the project owning the resource.
+```
