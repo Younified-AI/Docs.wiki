@@ -26,7 +26,7 @@ gantt
     Pilot Integration         :b2, after b1, 14d
 
     section Enablement
-    Workshop & Sandbox        :c1, after b2, 14d
+    Workshop & Sandbox        :c1, 04-01-2026, 14d
     Feedback Loop             :c2, after c1, 7d
 
     section Enforcement
