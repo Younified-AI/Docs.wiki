@@ -1,5 +1,4 @@
-```mermaid
-gantt
+```gantt
     title Standards Rollout Timeline
     dateFormat  W
     axisFormat Week %U
