@@ -22,7 +22,7 @@ gantt
     Gap Analysis              :a2, after a1, 7d
     
     section Foundation
-    Tooling Setup             :b1, 01, 14d
+    Tooling Setup             :b1, 03, 14d
     Pilot Integration         :b2, after b1, 14d
 ```
 ```mermaid
