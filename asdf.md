@@ -19,9 +19,9 @@ gantt
     
     section Assessment
     Charter & Inventory       :a1, 2026-02-05  1w
-    Gap Analysis              :a2,
+    Gap Analysis              
     
     section Foundation
-    Tooling Setup             :b1
-    Pilot Integration         :b2
+    Tooling Setup             
+    Pilot Integration         
 ```
