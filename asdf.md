@@ -11,3 +11,17 @@ gantt
     section Phase 3
     Testing     :c1, 2026-03-05, 7d
     Deployment  :c2, after c1, 7d   
+```
+```mermaid
+gantt
+    title Standards Rollout Timeline
+    dateFormat  YYYY-MM-DD
+    
+    section Assessment
+    Charter & Inventory       :a1, 2026-02-05  1w
+    Gap Analysis              :a2,
+    
+    section Foundation
+    Tooling Setup             :b1
+    Pilot Integration         :b2
+```
