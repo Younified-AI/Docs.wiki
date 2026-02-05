@@ -15,10 +15,10 @@ gantt
 ```mermaid
 gantt
     title Standards Rollout Timeline
-    dateFormat  w
+    dateFormat  ```mermaid
     
     section Assessment
-    Charter & Inventory       :a1,  1w
+    Charter & Inventory       
     Gap Analysis              
     
     section Foundation
