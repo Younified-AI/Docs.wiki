@@ -18,7 +18,7 @@ gantt
     dateFormat  Week
     
     section Assessment
-    Charter & Inventory       :a1, Week1, 7d
+    Charter & Inventory       :a1, 1, 7d
     Gap Analysis              :a2, after a1, 7d
     
     section Foundation
