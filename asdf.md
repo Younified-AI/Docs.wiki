@@ -15,7 +15,7 @@ gantt
 ```mermaid
 gantt
     title Standards Rollout Timeline
-    dateFormat  ```mermaid
+    dateFormat  YYYY-MM-DD
     
     section Assessment
     Charter & Inventory       
@@ -24,4 +24,7 @@ gantt
     section Foundation
     Tooling Setup             
     Pilot Integration         
+```
+```mermaid
+info
 ```
