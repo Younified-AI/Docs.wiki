@@ -28,14 +28,6 @@ gantt
     section Enablement
     Workshop & Sandbox        :c1, after 1w, 14d
     Feedback Loop             :c2, after c1, 7d
-    
-    section Enforcement
-    Phased Rollout            :d1, after c2, 14d
-    CI Enforcement Gates      :d2, after d1, 7d
-    
-    section Improvement
-    Retro & Iteration         :e1, after d2, 7d
-    Quarterly Cadence Start   :e2, after e1, 0d
 ```
 ```mermaid
 info
