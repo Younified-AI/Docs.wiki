@@ -16,7 +16,6 @@ gantt
 gantt
     title Standards Rollout Timeline
     dateFormat  W
-    axisFormat Week %U
     
     section Assessment
     Charter & Inventory       :0, 1W
