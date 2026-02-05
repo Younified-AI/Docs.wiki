@@ -17,8 +17,7 @@ gantt
     title Standards Rollout Timeline
     dateFormat W
     section Assessment
-    Charter & Inventory       
-    Gap Analysis              
+    Charter & Inventory   :1, 1W
 ```
 ```mermaid
 info
