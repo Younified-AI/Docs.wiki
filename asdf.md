@@ -16,14 +16,9 @@ gantt
 gantt
     title Standards Rollout Timeline
     dateFormat  YYYY-MM-DD
-    
     section Assessment
     Charter & Inventory       
     Gap Analysis              
-    
-    section Foundation
-    Tooling Setup             
-    Pilot Integration         
 ```
 ```mermaid
 info
