@@ -18,8 +18,8 @@ gantt
     dateFormat  W
     
     section Assessment
-    Charter & Inventory       :a1, 01, 7d
-    Gap Analysis              :a2, after a1, 7d
+    Charter & Inventory       :a1, 01, 1W
+    Gap Analysis              :a2, after a1, 1W
 
 ```
 ```mermaid
