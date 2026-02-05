@@ -35,7 +35,7 @@ gantt
     
     section Improvement
     Retro & Iteration         :e1, after d2, 7d
-    Quarterly Cadence Start   :e2, 0d
+    Quarterly Cadence Start   :e2, after e1, 0d
 ```
 ```mermaid
 info
