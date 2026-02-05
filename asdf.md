@@ -15,9 +15,13 @@ gantt
 ```mermaid
 gantt
     title Standards Rollout Timeline
-    dateFormat W
+    dateFormat  W
+    axisFormat Week %U
+    
     section Assessment
-    Charter & Inventory   :1, 1W
+    Charter & Inventory       :0, 1W
+    Gap Analysis              :1, 1W
+
 ```
 ```mermaid
 info
