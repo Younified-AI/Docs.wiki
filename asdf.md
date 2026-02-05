@@ -22,21 +22,8 @@ gantt
     Gap Analysis              :a2, after a1, 7d
     
     section Foundation
-    Tooling Setup             :b1, 02, 14d
+    Tooling Setup             :b1, 01, 14d
     Pilot Integration         :b2, after b1, 14d
-    
-    section Enablement
-    Workshop & Sandbox        :c1, 03, 14d
-    Feedback Loop             :c2, after c1, 7d
-    
-    section Enforcement
-    Phased Rollout            :d1, 05, 7d
-    CI Enforcement Gates      :d2, after d1 7d
-    
-    section Improvement
-    Retro & Iteration         :e1, 06, 7d
-    Quarterly Cadence Start   :e2, after e1, 0d
-
 ```
 ```mermaid
 info
