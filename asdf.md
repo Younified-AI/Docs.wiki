@@ -18,7 +18,7 @@ gantt
     dateFormat  W
     
     section Assessment
-    Charter & Inventory       :a1, W1, 7d
+    Charter & Inventory       :a1, 02-05-2026, 7d
     Gap Analysis              :a2, after a1, 7d
     
     section Foundation
