@@ -24,6 +24,10 @@ gantt
     section Foundation
     Tooling Setup             :b1, after a2, 14d
     Pilot Integration         :b2, after b1, 14d
+
+    section Enablement
+    Workshop & Sandbox        :c1, after b2, 14d
+    Feedback Loop             :c2, after c1, 7d
 ```
 ```mermaid
 info
