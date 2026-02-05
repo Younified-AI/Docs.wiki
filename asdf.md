@@ -18,8 +18,8 @@ gantt
     dateFormat  YYYY-MM-DD
     
     section Assessment
-    Charter & Inventory       :a1, 0, 7d
-    Gap Analysis              :a2, 1, 7d
+    Charter & Inventory       :a1, 2026-02-05, 7d
+    Gap Analysis              :a2, after a1, 7d
 
 ```
 ```mermaid
